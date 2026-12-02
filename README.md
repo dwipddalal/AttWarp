@@ -1,4 +1,4 @@
-# Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping
+# Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping [ICLR 2026]
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2510.09741)
 [![Project](https://img.shields.io/badge/Project-Page-black)](https://dwipddalal.github.io/Attwarp/)
